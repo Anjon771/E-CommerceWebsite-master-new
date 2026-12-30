@@ -1,22 +1,20 @@
-# E-CommerceWebsite
- A mobile responsive sample of E-Commerce Website using HTML, CSS, JavaScript and API's
- 
- 
- 
-### Home page
-![1](https://user-images.githubusercontent.com/17312616/65086776-b1beb080-d9d0-11e9-9983-143d61ed8fdc.png)
+# One Button Left
 
+A shirt shop page where a shirt is buttoned up wrong, opened and buttoned up again as you scroll It works on phones and computers.
 
+Redesigned by [Anjon](https://github.com/Anjon771).
 
-### Content Description page
-![2](https://user-images.githubusercontent.com/17312616/65086777-b1beb080-d9d0-11e9-9e2b-af3b7210bdf3.png)
+## Run it
 
+Open `index.html` in a browser. There is nothing to install.
 
+## Change it
 
-### Ordered List page
-![3](https://user-images.githubusercontent.com/17312616/65086778-b2574700-d9d0-11e9-9377-8e4886f582a8.png)
+- Items, prices and text: `data.js`
+- Colours: the `:root` line in `style.css`
 
+This is a demo. Orders are not sent anywhere.
 
+## Source
 
-### Order confirm page
-![4](https://user-images.githubusercontent.com/17312616/65086779-b2efdd80-d9d0-11e9-95d5-4b1a48eafe04.png)
+Based on E-CommerceWebsite The page, styles and scripts were rewritten; the images come from the original.

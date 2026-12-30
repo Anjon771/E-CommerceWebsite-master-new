@@ -1,95 +1,59 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <!-- <link rel="stylesheet" href="/style.css"> -->
-    <title> E-COMMERCE WEBSITE BY EDYODA | CREATED BY PRIYANKA SHARMA </title>
-    <!-- favicon -->
-    <link rel="icon" href="https://yt3.ggpht.com/a/AGF-l78km1YyNXmF0r3-0CycCA0HLA_i6zYn_8NZEg=s900-c-k-c0xffffffff-no-rj-mo" type="image/gif" sizes="16x16">
-    <!-- header links -->
-    <script src="https://kit.fontawesome.com/4a3b1f73a2.js"></script>
-    <link href="https://fonts.googleapis.com/css?family=Lato&display=swap" rel="stylesheet">
-    <!-- slider links -->
-    <!-- <script src="http://code.jquery.com/jquery-3.4.1.min.js" integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo=" crossorigin="anonymous"></script> -->
-    <script src="js/jQuery3.4.1.js"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick-theme.min.css">
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One Button Left | Start again</title>
+<meta name="description" content="A shirt shop page where a shirt is buttoned up wrong, opened, and buttoned up again as you scroll. Then a button falls off.">
+<link rel="icon" href="img/blu.webp">
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <!-- HEADER -->
-    <div id="1"></div>
-    <script>
-        load("header.html");
-        function load(url)
-        {
-            req = new XMLHttpRequest();
-            req.open("GET", url, false);
-            req.send(null);
-            document.getElementById(1).innerHTML = req.responseText;
-        }
-    </script>
-    <!-- SLIDER -->
-    <div id="2"></div>
-    <script>
-        load("slider.html");
-        function load(url)
-        {
-            req = new XMLHttpRequest();
-            req.open("GET", url, false);
-            req.send(null);
-            document.getElementById(2).innerHTML = req.responseText;
-        }
-    </script>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main">One Button Left</a>
+  <nav aria-label="Main"><a href="#make">Buttons</a><a href="#menu">Shirts</a><a href="#about">Mrs Lind</a><a href="#find">Lost</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+<div class="fb" aria-hidden="true"></div><div class="pk" aria-hidden="true"><svg viewBox="-52 -52 104 104"><circle r="50" fill="#fff"/><circle r="38.0" fill="none" stroke="#14453a" stroke-width="4.5" opacity=".35"/><circle cx="-12.0" cy="-12.0" r="6.0" fill="#14453a"/><circle cx="-12.0" cy="12.0" r="6.0" fill="#14453a"/><circle cx="12.0" cy="-12.0" r="6.0" fill="#14453a"/><circle cx="12.0" cy="12.0" r="6.0" fill="#14453a"/></svg><svg viewBox="-52 -52 104 104"><circle r="50" fill="#fff"/><circle r="38.0" fill="none" stroke="#14453a" stroke-width="4.5" opacity=".35"/><circle cx="-12.0" cy="-12.0" r="6.0" fill="#14453a"/><circle cx="-12.0" cy="12.0" r="6.0" fill="#14453a"/><circle cx="12.0" cy="-12.0" r="6.0" fill="#14453a"/><circle cx="12.0" cy="12.0" r="6.0" fill="#14453a"/></svg><svg viewBox="-52 -52 104 104"><circle r="50" fill="#fff"/><circle r="38.0" fill="none" stroke="#14453a" stroke-width="4.5" opacity=".35"/><circle cx="-12.0" cy="-12.0" r="6.0" fill="#14453a"/><circle cx="-12.0" cy="12.0" r="6.0" fill="#14453a"/><circle cx="12.0" cy="-12.0" r="6.0" fill="#14453a"/><circle cx="12.0" cy="12.0" r="6.0" fill="#14453a"/></svg><svg class="lo" viewBox="-52 -130 104 186"><path d="M0-130Q-10-80 0 0" stroke="#14453a" stroke-width="5" fill="none"/><circle r="50" fill="#e8553a"/><circle r="38.0" fill="none" stroke="#14453a" stroke-width="4.5" opacity=".35"/><circle cx="-12.0" cy="-12.0" r="6.0" fill="#14453a"/><circle cx="-12.0" cy="12.0" r="6.0" fill="#14453a"/><circle cx="12.0" cy="-12.0" r="6.0" fill="#14453a"/><circle cx="12.0" cy="12.0" r="6.0" fill="#14453a"/></svg></div>
+  <h1><span><i>There is one</i></span> <span><i>button left</i></span></h1>
+  <div class="say"><p>Three shirts, and three things for when a shirt goes wrong at ten to eight.</p><a class="btn" href="#menu">See the shirts</a></div>
+</div></section>
 
-    <!-- CONTENT SECTION -->
-    <div id="3"></div>
-    <script>
-        load("content.html");
-        function load(url)
-        {
-            req = new XMLHttpRequest();
-            req.open("GET", url, false);
-            req.send(null);
-            document.getElementById(3).innerHTML = req.responseText;
-        }
-    </script>
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><svg viewBox="0 0 600 600"><defs><clipPath id="mi"><rect width="600" height="600" rx="40"/></clipPath><pattern id="sr" width="36" height="36" patternUnits="userSpaceOnUse"><rect width="36" height="36" fill="#9cc4f5"/><rect width="12" height="36" fill="#fff"/></pattern></defs><g clip-path="url(#mi)"><rect width="600" height="600" fill="#ffc7d6"/><path d="M236 0H364V120Q300 170 236 120Z" fill="#c98d68"/><path d="M244 90Q300 150 356 90V130Q300 190 244 130Z" fill="#b57b57"/><rect x="214" y="110" width="172" height="500" fill="#fff"/><g id="hR"><path d="M300 150L386 70L520 120Q590 160 610 620H300Z" fill="url(#sr)"/><path d="M300 150H346V620H300Z" fill="#c4dcfb"/><path d="M386 58L300 154L372 214L412 82Z" fill="#c4dcfb" stroke="#14453a" stroke-width="6" stroke-linejoin="round"/><g id="ho" stroke="#14453a" stroke-width="7" stroke-linecap="round"><path d="M322 218V238"/><path d="M322 294V314"/><path d="M322 370V390"/><path d="M322 446V466"/><path d="M322 522V542"/></g></g><g id="hL"><path d="M300 150L214 70L80 120Q10 160-10 620H300Z" fill="url(#sr)"/><path d="M260 150H306V620H260Z" fill="#c4dcfb"/><path d="M214 58L300 154L228 214L188 82Z" fill="#c4dcfb" stroke="#14453a" stroke-width="6" stroke-linejoin="round"/></g><g id="bs"><g><circle r="21" fill="#fff"/><circle r="16.0" fill="none" stroke="#14453a" stroke-width="1.9" opacity=".35"/><circle cx="-5.0" cy="-5.0" r="2.5" fill="#14453a"/><circle cx="-5.0" cy="5.0" r="2.5" fill="#14453a"/><circle cx="5.0" cy="-5.0" r="2.5" fill="#14453a"/><circle cx="5.0" cy="5.0" r="2.5" fill="#14453a"/></g><g><circle r="21" fill="#fff"/><circle r="16.0" fill="none" stroke="#14453a" stroke-width="1.9" opacity=".35"/><circle cx="-5.0" cy="-5.0" r="2.5" fill="#14453a"/><circle cx="-5.0" cy="5.0" r="2.5" fill="#14453a"/><circle cx="5.0" cy="-5.0" r="2.5" fill="#14453a"/><circle cx="5.0" cy="5.0" r="2.5" fill="#14453a"/></g><g><circle r="21" fill="#fff"/><circle r="16.0" fill="none" stroke="#14453a" stroke-width="1.9" opacity=".35"/><circle cx="-5.0" cy="-5.0" r="2.5" fill="#14453a"/><circle cx="-5.0" cy="5.0" r="2.5" fill="#14453a"/><circle cx="5.0" cy="-5.0" r="2.5" fill="#14453a"/><circle cx="5.0" cy="5.0" r="2.5" fill="#14453a"/></g><g><circle r="21" fill="#fff"/><circle r="16.0" fill="none" stroke="#14453a" stroke-width="1.9" opacity=".35"/><circle cx="-5.0" cy="-5.0" r="2.5" fill="#14453a"/><circle cx="-5.0" cy="5.0" r="2.5" fill="#14453a"/><circle cx="5.0" cy="-5.0" r="2.5" fill="#14453a"/><circle cx="5.0" cy="5.0" r="2.5" fill="#14453a"/></g><g><circle r="21" fill="#fff"/><circle r="16.0" fill="none" stroke="#14453a" stroke-width="1.9" opacity=".35"/><circle cx="-5.0" cy="-5.0" r="2.5" fill="#14453a"/><circle cx="-5.0" cy="5.0" r="2.5" fill="#14453a"/><circle cx="5.0" cy="-5.0" r="2.5" fill="#14453a"/><circle cx="5.0" cy="5.0" r="2.5" fill="#14453a"/></g></g><g id="q"><circle cx="488" cy="96" r="58" fill="#fff"/><text x="488" y="122" text-anchor="middle" font-size="76" fill="#e8553a" id="qt">?</text></g></g></svg></div>
+  <div><h2>Ten to eight</h2><ol id="steps">
+    <li><h3>From the top</h3><p>One, two, three. You are not even looking.</p></li>
+    <li><h3>Hm</h3><p>There is a button and no hole. Up there, there is a hole and no button.</p></li>
+    <li><h3>Undo it all</h3><p>Say a word. Not that word.</p></li>
+    <li><h3>Perfect</h3><p>All five. Very straight. And one has just fallen off.</p></li>
+  </ol></div>
+</div></div></section>
 
-    <!-- FOOTER -->
-    <div id="4"></div>
-    <script>
-        load("footer.html");
-        function load(url)
-        {
-            req = new XMLHttpRequest();
-            req.open("GET", url, false);
-            req.send(null);
-            document.getElementById(4).innerHTML = req.responseText;
-        }
-    </script>
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">Hang them up</h2><div id="filter" role="group" aria-label="Filter"></div><ul id="list"></ul></div></section>
 
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">Mrs Lind sews</h2><p class="rise">Mrs Lind has a chair by the window and will put your button back while you wait. You wait in your coat. It takes four minutes.</p><p class="rise">Mrs Lind has never once done up a cardigan wrong. We watch, and we hope.</p></div>
+  <div class="pic2 rise"><img src="img/thr.webp" alt="A needle and a roll of green thread" width="448" height="493" loading="lazy"></div>
+</div></section>
+<section class="info" id="find"><div class="wrap two">
+  <div class="pic2 rise"><img src="img/box.webp" alt="A red box full of buttons" width="504" height="533" loading="lazy"></div>
+  <div><h2 class="rise">Where did the button go?</h2><p class="rise">Under the fridge. All of them are under the fridge. Come in with the shirt and choose a new one from the box.</p><p class="rise"><a class="btn" href="#menu">Get a spare</a></p></div>
+</div></section>
+</main>
+<footer>
+<p class="word" aria-hidden="true" style="font-size:min(37vw,592px)"><span style="--i:0">A</span><span style="--i:1">g</span><span style="--i:2">a</span><span style="--i:3">i</span><span style="--i:4">n</span></p><div class="wrap foot"><p>From the top. Slowly this time.</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your basket</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Place order</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
 </body>
-
-<!-- slider JS START -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.js"></script>
-<script>
-    $(document).ready(function()
-    {
-    $('#containerSlider').slick({
-        dots: true,
-        infinite: true,
-        slidesToShow: 1,
-        slidesToScroll: 1,
-        autoplay: true,
-        autoplaySpeed: 1500,
-        });
-    });
-</script>
-<!-- slider JS ENDS -->
-
-<!-- content JS -->
-<script src="content.js"></script>
-
 </html>
